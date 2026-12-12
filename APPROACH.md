@@ -86,5 +86,5 @@ schema-valid and on time when the LLM is down.
 
 ## AI tools used
 
-Claude (agentic coding assistant) for scaffolding, the eval harness and debugging the proxy 403s. I reviewed
+OpenAI Codex (agentic coding assistant) for scaffolding, the eval harness and debugging the proxy 403s. I reviewed
 every decision above.
