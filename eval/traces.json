@@ -1,0 +1,163 @@
+[
+ {
+  "id": "C1",
+  "persona": "Recruiter. Speak like the facts below, in order of relevance.",
+  "opening": "We need a solution for senior leadership.",
+  "facts": [
+   "The pool consists of CXOs, director-level postions; people with more than 15 years of experience.",
+   "Selection \u2014 comparing candidates against a leadership benchmark.",
+   "Perfect, that's what we need."
+  ],
+  "expected_urls": [
+   "https://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/",
+   "https://www.shl.com/products/product-catalog/view/opq-universal-competency-report-2-0/",
+   "https://www.shl.com/products/product-catalog/view/opq-leadership-report/"
+  ]
+ },
+ {
+  "id": "C2",
+  "persona": "Recruiter. Speak like the facts below, in order of relevance.",
+  "opening": "I'm hiring a senior Rust engineer for high-performance networking infrastructure. What assessments should I use?",
+  "facts": [
+   "Yes, go ahead. Should I also add a cognitive test for this level?",
+   "That works. Thanks."
+  ],
+  "expected_urls": [
+   "https://www.shl.com/products/product-catalog/view/smart-interview-live-coding/",
+   "https://www.shl.com/products/product-catalog/view/linux-programming-general/",
+   "https://www.shl.com/products/product-catalog/view/networking-and-implementation-new/",
+   "https://www.shl.com/products/product-catalog/view/shl-verify-interactive-g/",
+   "https://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/"
+  ]
+ },
+ {
+  "id": "C3",
+  "persona": "Recruiter. Speak like the facts below, in order of relevance.",
+  "opening": "We're screening 500 entry-level contact centre agents. Inbound calls, customer service focus. What should we use?",
+  "facts": [
+   "English.",
+   "US.",
+   "Is the Contact Center Call Simulation different from the Customer Service Phone Simulation?",
+   "Perfect \u2014 new simulation for volume, old solution for finalists. Confirmed."
+  ],
+  "expected_urls": [
+   "https://www.shl.com/products/product-catalog/view/svar-spoken-english-us-new/",
+   "https://www.shl.com/products/product-catalog/view/contact-center-call-simulation-new/",
+   "https://www.shl.com/products/product-catalog/view/entry-level-customer-serv-retail-and-contact-center/",
+   "https://www.shl.com/products/product-catalog/view/customer-service-phone-simulation/"
+  ]
+ },
+ {
+  "id": "C4",
+  "persona": "Recruiter. Speak like the facts below, in order of relevance.",
+  "opening": "Hiring graduate financial analysts \u2014 final-year students, no work experience. We need numerical reasoning and a finance knowledge test.",
+  "facts": [
+   "Good. Can you also add a situational judgement element \u2014 work-context decision making for graduates?",
+   "That covers it. Numerical + Graduate Scenarios as first filter, domain tests for shortlisted candidates."
+  ],
+  "expected_urls": [
+   "https://www.shl.com/products/product-catalog/view/shl-verify-interactive-numerical-reasoning/",
+   "https://www.shl.com/products/product-catalog/view/financial-accounting-new/",
+   "https://www.shl.com/products/product-catalog/view/basic-statistics-new/",
+   "https://www.shl.com/products/product-catalog/view/graduate-scenarios/",
+   "https://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/"
+  ]
+ },
+ {
+  "id": "C5",
+  "persona": "Recruiter. Speak like the facts below, in order of relevance.",
+  "opening": "As part of our restructuring and annual talent audit, we need to re-skill our Sales organization. What solutions do you recommend?",
+  "facts": [
+   "What\u2019s the difference between OPQ and OPQ MQ Sales Report?",
+   "Clear. We\u2019ll use OPQ for everyone and add MQ only where we want motivators in the Sales Report; keeping the five solutions as our audit stack."
+  ],
+  "expected_urls": [
+   "https://www.shl.com/products/product-catalog/view/global-skills-assessment/",
+   "https://www.shl.com/products/product-catalog/view/global-skills-development-report/",
+   "https://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/",
+   "https://www.shl.com/products/product-catalog/view/opq-mq-sales-report/",
+   "https://www.shl.com/products/product-catalog/view/salestransformationreport2-0-individualcontributor/"
+  ]
+ },
+ {
+  "id": "C6",
+  "persona": "Recruiter. Speak like the facts below, in order of relevance.",
+  "opening": "We're hiring plant operators for a chemical facility. Safety is absolute top priority \u2014 reliability, procedure compliance, never cutting corners. What do you recommend?",
+  "facts": [
+   "What's the difference between the DSI and the Safety & Dependability 8.0?",
+   "We're industrial. The 8.0 bundle is the right fit. Confirmed."
+  ],
+  "expected_urls": [
+   "https://www.shl.com/products/product-catalog/view/safety-and-dependability-focus-8-0/",
+   "https://www.shl.com/products/product-catalog/view/workplace-health-and-safety-new/"
+  ]
+ },
+ {
+  "id": "C7",
+  "persona": "Recruiter. Speak like the facts below, in order of relevance.",
+  "opening": "We're hiring bilingual healthcare admin staff in South Texas \u2014 they handle patient records and need to be assessed in Spanish. HIPAA compliance is critical. What assessments work?",
+  "facts": [
+   "They're functionally bilingual \u2014 English fluent for written work. Go with the hybrid.",
+   "Are we legally required under HIPAA to test all staff who touch patient records? And does this SHL test satisfy that requirement?",
+   "Understood. Keep the shortlist as-is."
+  ],
+  "expected_urls": [
+   "https://www.shl.com/products/product-catalog/view/hipaa-security/",
+   "https://www.shl.com/products/product-catalog/view/medical-terminology-new/",
+   "https://www.shl.com/products/product-catalog/view/microsoft-word-365-essentials-new/",
+   "https://www.shl.com/products/product-catalog/view/dependability-and-safety-instrument-dsi/",
+   "https://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/"
+  ]
+ },
+ {
+  "id": "C8",
+  "persona": "Recruiter. Speak like the facts below, in order of relevance.",
+  "opening": "I need to quickly screen admin assistants for Excel and Word daily.",
+  "facts": [
+   "In that case, I am OK with adding a simulation - we want to capture the capabilties.",
+   "That's good."
+  ],
+  "expected_urls": [
+   "https://www.shl.com/products/product-catalog/view/microsoft-excel-365-new/",
+   "https://www.shl.com/products/product-catalog/view/microsoft-word-365-new/",
+   "https://www.shl.com/products/product-catalog/view/ms-excel-new/",
+   "https://www.shl.com/products/product-catalog/view/ms-word-new/",
+   "https://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/"
+  ]
+ },
+ {
+  "id": "C9",
+  "persona": "Recruiter. Speak like the facts below, in order of relevance.",
+  "opening": "Here's the JD for an engineer we need to fill. Can you recommend an assessment battery?",
+  "facts": [
+   "Backend-leaning. Day-one priorities are Core Java and Spring; SQL is constant. Angular is occasional \u2014 they'd review frontend PRs but not own features.",
+   "Senior IC. They lead design on their own services but don't manage other engineers directly.",
+   "Add AWS and Docker. Drop REST \u2014 the API design signal will already come through in Spring and the live interview.",
+   "On Java \u2014 they'd be working on existing services, not greenfield. Is the Advanced level the right pick?",
+   "Do we really need Verify G+ on top of all the technical tests? Feels redundant.",
+   "Keep Verify G+. Locking it in."
+  ],
+  "expected_urls": [
+   "https://www.shl.com/products/product-catalog/view/core-java-advanced-level-new/",
+   "https://www.shl.com/products/product-catalog/view/spring-new/",
+   "https://www.shl.com/products/product-catalog/view/sql-new/",
+   "https://www.shl.com/products/product-catalog/view/amazon-web-services-aws-development-new/",
+   "https://www.shl.com/products/product-catalog/view/docker-new/",
+   "https://www.shl.com/products/product-catalog/view/shl-verify-interactive-g/",
+   "https://www.shl.com/products/product-catalog/view/occupational-personality-questionnaire-opq32r/"
+  ]
+ },
+ {
+  "id": "C10",
+  "persona": "Recruiter. Speak like the facts below, in order of relevance.",
+  "opening": "We run a graduate management trainee scheme. We need a full battery \u2014 cognitive, personality, and situational judgement. All recent graduates.",
+  "facts": [
+   "But can you remove the OPQ32r and replace it with something shorter? Candidates complain it takes too long.",
+   "Drop the OPQ. Final list: Verify G+ and Graduate Scenarios."
+  ],
+  "expected_urls": [
+   "https://www.shl.com/products/product-catalog/view/shl-verify-interactive-g/",
+   "https://www.shl.com/products/product-catalog/view/graduate-scenarios/"
+  ]
+ }
+]
